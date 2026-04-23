@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: e09e46b94c3034869b8683c75c59747b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - emotionsManager: {instanceID: 0}
+  - emotionImage: {instanceID: 0}
+  - instructionText: {instanceID: 0}
+  - feedbackText: {instanceID: 0}
+  - timerText: {instanceID: 0}
+  - roundText: {instanceID: 0}
+  - successPanel: {instanceID: 0}
+  - characterAnimator: {instanceID: 0}
+  - happySprite: {instanceID: 0}
+  - sadSprite: {instanceID: 0}
+  - angrySprite: {instanceID: 0}
+  - surprisedSprite: {instanceID: 0}
+  - audioSource: {instanceID: 0}
+  - correctSound: {instanceID: 0}
+  - wrongSound: {instanceID: 0}
+  - countdownSound: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
