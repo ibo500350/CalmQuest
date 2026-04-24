@@ -12,6 +12,8 @@ Navigate to the cloned CalmQuest folder and select it
 Make sure Unity 6000.3.2f1 is selected as the editor version
 Click Open
 
+more help downloading / setting up the project: https://learn.unity.com/course/collaborate-with-github-desktop/tutorial/clone-a-unity-project-from-github?version=6.2
+
 
 Package Setup
 After opening the project you will see errors in the Console. This is expected — follow the steps below to resolve them.
