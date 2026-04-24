@@ -54,14 +54,14 @@ if (motionCenter.HasValue && motionSum > motionThreshold)
     // Quad size in world units
     Vector3 quadSize = webcamPanel.transform.localScale;
 
-    // Map pixel coords (0..width, 0..height) to Quad local coords (-width/2 .. width/2)
+    // Map pixel coords
     float localX = (motionCenter.Value.x / camTex.width - 0.5f) * quadSize.x;
     float localY = (motionCenter.Value.y / camTex.height - 0.5f) * quadSize.y;
 
     // Position slightly in front of Quad
     Vector3 motionWorldPos = webcamPanel.transform.position + new Vector3(localX, localY, -0.1f);
 
-    // Optional: debug sphere
+    // debug sphere
     GameObject sphere = GameObject.CreatePrimitive(PrimitiveType.Sphere);
     sphere.transform.position = motionWorldPos;
     sphere.transform.localScale = Vector3.one * 0.1f;

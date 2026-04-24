@@ -39,7 +39,7 @@ public class HandTracker : MonoBehaviour
             return;
         }
 
-        // --- Step 1: Collect motion pixels ---
+        //  Collect motion pixels 
         List<Vector2> motionPixels = new List<Vector2>();
 
         for (int i = 0; i < currentFrame.Length; i += sampleStep)
@@ -56,8 +56,8 @@ public class HandTracker : MonoBehaviour
             }
         }
 
-        // --- Step 2: Find the largest blob ---
-        // Not enough motion to be a real hand — ignore it
+        //  Find the largest blob 
+        // Not enough motion to be a real hand,nignore it
         if (motionPixels.Count < minMotionPixels)
         {
             previousFrame = currentFrame;
@@ -66,16 +66,16 @@ public class HandTracker : MonoBehaviour
 
         Vector2 bestBlobCenter = FindLargestBlob(motionPixels);
 
-        // --- Step 3: Map to world position ---
+        // Map to world position
         Vector3 panelScale = webcamPanel.transform.localScale;
 
-        // Mirror X so movement feels natural (front-facing camera)
+        // Mirror X so movement feels natural (sstill cant get it working, image output is still mirrored, was supposed to mirror it so output is normal looking)
         float localX = (1f - bestBlobCenter.x / camTex.width - 0.5f) * panelScale.x;
         float localY = (bestBlobCenter.y / camTex.height - 0.5f) * panelScale.y;
 
         Vector3 targetPos = webcamPanel.transform.position + new Vector3(localX, localY, zOffset);
 
-        // --- Step 4: Smooth the position ---
+        // Smooth the position
         if (!hasPosition)
         {
             smoothedPosition = targetPos;
@@ -85,7 +85,7 @@ public class HandTracker : MonoBehaviour
         smoothedPosition = Vector3.Lerp(smoothedPosition, targetPos, smoothing);
         transform.position = smoothedPosition;
 
-        // --- Step 5: Check bubble collisions ---
+        // Check bubble collisions
         foreach (Bubble bubble in FindObjectsOfType<Bubble>())
         {
             if (Vector3.Distance(transform.position, bubble.transform.position) < collisionRadius)
