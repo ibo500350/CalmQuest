@@ -1,4 +1,4 @@
-CalmQuest
+**CalmQuest**
 
 what the project is about:
 CalmQuest is a therapy aid tool for children with autism or learning disabilities aged 4-8. the aid features some games for the children to play with supervision from therapists or parents. the games promote healthy learning using tools that help with emotion recognition, dexterity and cognitive aid like with math.
